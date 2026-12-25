@@ -1,0 +1,28 @@
+{
+  "tracks": [
+    {
+      "title": "All I Want for Christmas Is You",
+      "src": "./assets/aistudio/All_I_Want_For_Christmas_Is_You_-_Mariah_Carey__Karaoke_Songs_With_Lyrics_-_Original_Key__256k__a711066c.mp3",
+      "startSec": 12.2,
+      "endSec": 249.5
+    },
+    {
+      "title": "Last Christmas",
+      "src": "./assets/aistudio/Wham__-_Last_Christmas__Single_Edit___Karaoke_Version__256k__6e4a8767.mp3",
+      "startSec": 7.8,
+      "endSec": 279.6
+    },
+    {
+      "title": "Rockin' Around the Christmas Tree",
+      "src": "./assets/aistudio/Brenda_Lee_-_Rockin__Around_The_Christmas_Tree__Karaoke_Version__256k__d98a7f40.mp3",
+      "startSec": 12.4,
+      "endSec": 135.3
+    },
+    {
+      "title": "Snowman",
+      "src": "./assets/aistudio/Sia_-_Snowman__Karaoke_Version__128k__5ea0e771.mp3",
+      "startSec": 12.3,
+      "endSec": 173.8
+    }
+  ]
+}

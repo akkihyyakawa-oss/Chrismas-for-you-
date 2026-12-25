@@ -1,0 +1,6 @@
+{
+  "name": "Winterhaven Christmas Open World",
+  "description": "A cozy 3D winter open-world life simulation and social hangout featuring enterable cafes, restaurants, a lodge hotel, snowy pine forest campfire, Maya companion AI, and looping Christmas music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
